@@ -12,3 +12,4 @@ Then based on the observed parameters a small AI which is specifically designed 
 When the green-light is on for the traffic and red-light for the pedestrians the software system will analyze the number of pedestrians waiting to cross the road, the traffic flow, and the types of vehicles in the traffic flow and make decisions based on  those parameters. While the red-light is on for traffic and green-light is on for pedestrians the system will analyze the pedestrian movements on the crossing and take decisions based on those parameters. In both cases the system will simultaneously analyze the video footage for vehicles and pedestrians violating the red-light conditions. Additionally it will check for overtaking of vehicles on the crossing.
 
 ## Related Publications ##
+[Blog Post, Introducing ViDasa](http://madumalt.blogspot.com/2015/11/vidasa-vision-based-pedestrian-crossing.html)
